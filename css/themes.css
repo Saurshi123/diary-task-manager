@@ -1,0 +1,302 @@
+/* ============================================
+   NEON THEME
+   ============================================ */
+[data-theme="neon"] {
+    --paper-bg: #0a0a12;
+    --paper-line: #1a1a2e;
+    --ink-color: #e0e0ff;
+    --pencil-grey: #6a6a8a;
+    --header-bg: rgba(10, 10, 18, 0.95);
+    --panel-bg: #0f0f1a;
+    --border-color: #2a2a4a;
+    --shadow-soft: 0 4px 20px rgba(0, 255, 255, 0.08);
+    --shadow-page: 0 8px 32px rgba(0, 255, 255, 0.12);
+
+    /* Neon category colors */
+    --cat-work: #ff3366;
+    --cat-unns: #cc33ff;
+    --cat-home: #33ccff;
+    --cat-family: #33ff99;
+    --cat-finance: #ffcc33;
+    --cat-longterm: #33ffcc;
+}
+
+[data-theme="neon"] body {
+    background: #050508;
+}
+
+[data-theme="neon"] .diary-container {
+    background: linear-gradient(to bottom, #0a0a12, #050508);
+}
+
+[data-theme="neon"] .diary-page {
+    box-shadow: 
+        0 0 20px rgba(0, 255, 255, 0.05),
+        0 8px 32px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(0, 255, 255, 0.08);
+}
+
+[data-theme="neon"] .diary-page::before {
+    background: repeating-linear-gradient(
+        transparent,
+        transparent 31px,
+        rgba(0, 255, 255, 0.03) 31px,
+        rgba(0, 255, 255, 0.03) 32px
+    );
+}
+
+[data-theme="neon"] .task-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(8px);
+}
+
+[data-theme="neon"] .task-card:hover {
+    box-shadow: 0 0 16px rgba(0, 255, 255, 0.1);
+    border-color: rgba(0, 255, 255, 0.2);
+}
+
+[data-theme="neon"] .task-card.highlight {
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 0 12px var(--page-accent, rgba(0,255,255,0.15));
+}
+
+[data-theme="neon"] .page-tab {
+    box-shadow: 
+        2px 2px 12px rgba(0,0,0,0.4),
+        0 0 8px var(--tab-glow, rgba(255,255,255,0.2));
+}
+
+[data-theme="neon"] .btn-primary {
+    background: linear-gradient(135deg, #ff3366, #cc33ff);
+    box-shadow: 0 0 20px rgba(204, 51, 255, 0.3);
+}
+
+[data-theme="neon"] .btn-primary:hover {
+    box-shadow: 0 0 30px rgba(204, 51, 255, 0.5);
+}
+
+[data-theme="neon"] .icon-btn:hover {
+    background: rgba(0, 255, 255, 0.1);
+}
+
+[data-theme="neon"] .handwriting-input {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(0, 255, 255, 0.15);
+    color: #e0e0ff;
+}
+
+[data-theme="neon"] .handwriting-input:focus {
+    border-color: rgba(0, 255, 255, 0.4);
+    box-shadow: 0 0 12px rgba(0, 255, 255, 0.1);
+}
+
+[data-theme="neon"] .voice-btn {
+    background: linear-gradient(135deg, #ff3366, #ff0066);
+    animation: neon-pulse 2s infinite;
+}
+
+@keyframes neon-pulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255, 51, 102, 0.4); }
+    50% { box-shadow: 0 0 0 10px rgba(255, 51, 102, 0); }
+}
+
+[data-theme="neon"] .modal-content,
+[data-theme="neon"] .side-panel {
+    background: #0f0f1a;
+    border: 1px solid rgba(0, 255, 255, 0.1);
+}
+
+[data-theme="neon"] .toast {
+    background: rgba(15, 15, 26, 0.95);
+    border: 1px solid rgba(0, 255, 255, 0.2);
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.1);
+}
+
+[data-theme="neon"] .dot.active {
+    background: #33ccff;
+    box-shadow: 0 0 8px #33ccff;
+}
+
+[data-theme="neon"] .setting-btn {
+    background: rgba(255, 255, 255, 0.03);
+    border-color: rgba(0, 255, 255, 0.1);
+}
+
+[data-theme="neon"] .setting-btn:hover {
+    background: rgba(0, 255, 255, 0.05);
+    border-color: rgba(0, 255, 255, 0.2);
+}
+
+/* Scanline effect overlay */
+[data-theme="neon"] .diary-page::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 2px,
+        rgba(0, 255, 255, 0.015) 2px,
+        rgba(0, 255, 255, 0.015) 4px
+    );
+    pointer-events: none;
+    z-index: 2;
+}
+
+/* ============================================
+   NOTEPAD THEME
+   ============================================ */
+[data-theme="notepad"] {
+    --font-hand: 'Kalam', cursive;
+    --font-body: 'Kalam', cursive;
+
+    --paper-bg: #fef9c3;
+    --paper-line: #bfdbfe;
+    --ink-color: #1e3a5f;
+    --pencil-grey: #64748b;
+    --header-bg: rgba(254, 249, 195, 0.95);
+    --panel-bg: #fef9c3;
+    --border-color: #cbd5e1;
+    --shadow-soft: 0 4px 16px rgba(0,0,0,0.06);
+    --shadow-page: 0 6px 24px rgba(0,0,0,0.1);
+
+    --cat-work: #dc2626;
+    --cat-unns: #7c3aed;
+    --cat-home: #2563eb;
+    --cat-family: #16a34a;
+    --cat-finance: #d97706;
+    --cat-longterm: #0891b2;
+}
+
+[data-theme="notepad"] body {
+    background: #e2e8f0;
+}
+
+[data-theme="notepad"] .diary-container {
+    background: #cbd5e1;
+}
+
+[data-theme="notepad"] .diary-page {
+    background: #fef9c3;
+    box-shadow: 
+        1px 1px 0 #e2e8f0,
+        2px 2px 0 #cbd5e1,
+        3px 3px 0 #94a3b8,
+        4px 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Blue lines like notebook */
+[data-theme="notepad"] .diary-page::before {
+    background: repeating-linear-gradient(
+        transparent,
+        transparent 27px,
+        #bfdbfe 27px,
+        #bfdbfe 28px
+    );
+    opacity: 0.8;
+}
+
+/* Red margin line */
+[data-theme="notepad"] .diary-page::after {
+    content: '';
+    position: absolute;
+    left: 48px;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #fca5a5;
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+[data-theme="notepad"] .page-header,
+[data-theme="notepad"] .page-content {
+    padding-left: 32px;
+}
+
+[data-theme="notepad"] .task-card {
+    background: rgba(255, 255, 255, 0.5);
+    border: 1px solid rgba(0,0,0,0.05);
+    border-radius: 2px;
+}
+
+[data-theme="notepad"] .task-card:hover {
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.08);
+}
+
+[data-theme="notepad"] .btn-primary {
+    background: #1e3a5f;
+    border-radius: 2px;
+    font-family: 'Kalam', cursive;
+}
+
+[data-theme="notepad"] .btn-secondary {
+    border-radius: 2px;
+    font-family: 'Kalam', cursive;
+}
+
+[data-theme="notepad"] .handwriting-input {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 2px;
+    border-color: #bfdbfe;
+}
+
+[data-theme="notepad"] .page-tab {
+    border-radius: 2px 0 0 2px;
+    box-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+[data-theme="notepad"] .modal-content,
+[data-theme="notepad"] .side-panel {
+    background: #fef9c3;
+    border-radius: 4px 4px 0 0;
+}
+
+[data-theme="notepad"] .setting-btn {
+    background: rgba(255, 255, 255, 0.4);
+    border-radius: 2px;
+}
+
+[data-theme="notepad"] .cover-emboss {
+    font-family: 'Kalam', cursive;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+[data-theme="notepad"] .page-title {
+    font-family: 'Kalam', cursive;
+    font-weight: 700;
+}
+
+[data-theme="notepad"] .task-name {
+    font-family: 'Kalam', cursive;
+}
+
+[data-theme="notepad"] .subtask-text {
+    font-family: 'Kalam', cursive;
+}
+
+/* Hole punches for notepad feel */
+[data-theme="notepad"] .diary-page {
+    position: relative;
+}
+
+[data-theme="notepad"] .page-holes {
+    position: absolute;
+    left: 12px;
+    top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    z-index: 5;
+}
+
+[data-theme="notepad"] .page-hole {
+    width: 10px;
+    height: 10px;
+    background: #cbd5e1;
+    border-radius: 50%;
+    box-shadow: inset 1px 1px 2px rgba(0,0,0,0.2);
+}
