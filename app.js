@@ -10,12 +10,12 @@ import { getFirestore, collection, doc, setDoc, getDoc, onSnapshot, writeBatch, 
 // CONFIGURATION
 // ============================================
 const FIREBASE_CONFIG = {
-    apiKey: "YOUR_API_KEY",
-    authDomain: "your-project.firebaseapp.com",
-    projectId: "your-project-id",
-    storageBucket: "your-project.appspot.com",
-    messagingSenderId: "123456789",
-    appId: "your-app-id"
+   apiKey: "AIzaSyBcQ62bSuNM6VieVi0yyOsnuK7h4ebuid0",
+  authDomain: "diary-1c196.firebaseapp.com",
+  projectId: "diary-1c196",
+  storageBucket: "diary-1c196.firebasestorage.app",
+  messagingSenderId: "865692665912",
+  appId: "1:865692665912:web:cc2a17b134fd11bb93fecd"
 };
 
 // Initialize Firebase
